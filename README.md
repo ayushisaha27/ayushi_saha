@@ -48,9 +48,14 @@ Qualification| Institution| Percentage
 
 - Build practical knowledge in Business Analytics.
 - Improve my programming and analytical skills.
-- Work on real-world business and data projects.
+- Work on real-world business and data projects and marketing skills.
 - Explore the applications of AI in business.
 - Develop a strong professional portfolio.
+
+---
+💜 MY MOTTO
+
+✨ "Dream boldly. Learn continuously. Create fearlessly. Lead with purpose." ✨
 
 ---
 
