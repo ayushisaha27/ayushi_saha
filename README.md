@@ -1,4 +1,4 @@
-🌸 Hello, I am Ayushi Saha!
+🌸 Ms.Ayushi Saha
 
 🎓 BBA General Student | 📊 Business Analytics (IBM)
 
