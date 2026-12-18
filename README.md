@@ -59,7 +59,7 @@ Qualification| Institution| Percentage
 - 📧 Personal Email: ayushisaha.official@gmail.com
 - 📱 Mobile: 7003260849
 - 🎓 College Email: ayushisaha.26@bhawanipurglobal.edu.in
-- 🪪 College ID: 26277040547
+- 🪪 College ID: 26277030547
 ---
 
 🌟 Thank You for Visiting My Profile!
