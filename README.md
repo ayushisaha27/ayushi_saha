@@ -1,4 +1,4 @@
-🌸 Hello, I'm Ayushi Saha!
+🌸 Hello, I am Ayushi Saha!
 
 🎓 BBA General Student | 📊 Business Analytics (IBM)
 
@@ -6,7 +6,7 @@
 
 I'm currently pursuing a Bachelor of Business Administration (BBA General) at Bhawanipur Global Campus (BGC), with a focus on Business Analytics through IBM.
 
-I'm interested in exploring the intersection of business, technology, data and innovation. I'm continuously learning new skills and developing my knowledge through academic projects and practical experiences.
+I'm interested in exploring the intersection of business and marketing, technology, data and innovation. I am continuously learning new skills and developing my knowledge through academic projects and practical experiences.
 
 ---
 
@@ -27,7 +27,7 @@ I'm interested in exploring the intersection of business, technology, data and i
 Qualification| Institution| Percentage
 
 Class 10| Kamala Girls School| 85%
-Class 12| Kamala Girls School| 88%
+Class 12| Kamala Girls School| 90%
 
 ---
 
@@ -55,9 +55,10 @@ Class 12| Kamala Girls School| 88%
 
 📬 Connect With Me
 
-- 📧 Email: ayushisaha.official@gmail.com
+- 📧 Personal Email: ayushisaha.official@gmail.com
 - 📱 Mobile: 7003260849
-
+- 🎓 College Email: ayushisaha.26@bhawanipurglobal.edu.in
+- 🪪 College ID: 26277040547
 ---
 
 🌟 Thank You for Visiting My Profile!
