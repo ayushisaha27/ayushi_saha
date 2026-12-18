@@ -60,7 +60,7 @@ Qualification| Institution| Percentage
 
 ---
 
-📬 Connect With Me
+📬 Contact Details
 
 - 📧 Personal Email: ayushisaha.official@gmail.com
 - 📱 Mobile: 7003260849
