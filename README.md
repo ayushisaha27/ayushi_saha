@@ -1,28 +1,67 @@
-AYUSHI SAHA
+🌸 Hello, I'm Ayushi Saha!
 
-Contact Information
+🎓 BBA General Student | 📊 Business Analytics (IBM)
 
-- Email: ayushisaha.official@gmail.com
-- Mobile: 7003260849
+✨ Welcome to my GitHub profile!
 
-Educational Background
+I'm currently pursuing a Bachelor of Business Administration (BBA General) at Bhawanipur Global Campus (BGC), with a focus on Business Analytics through IBM.
 
-Class 10 – Secondary Education
+I'm interested in exploring the intersection of business, technology, data and innovation. I'm continuously learning new skills and developing my knowledge through academic projects and practical experiences.
 
-- School: Kamala Girls School
-- Percentage: 85%
+---
 
-Class 12 – Higher Secondary Education
+👩🏻‍🎓 About Me
 
-- School: Kamala Girls School
-- Percentage: 88%
+- 🎓 Currently pursuing BBA General
+- 🏫 Bhawanipur Global Campus (BGC)
+- 📊 Business Analytics – IBM Programme
+- 📚 Section B | First Semester
+- ⏳ Course Duration: 4 Years
+- 🎯 Expected Graduation: 2030
+- 💡 Interested in Business, Data Analytics and Technology
 
-Current Academic Status
+---
 
-- Institution: Bhawanipur Global Campus (BGC)
-- Degree: Bachelor of Business Administration (BBA)
-- Programme: BBA General
-- Specialization: Business Analytics (IBM)
-- Section: B
-- Semester: First Semester
-- Status: Currently Pursuing
+🏫 Educational Background
+
+Qualification| Institution| Percentage
+Class 10| Kamala Girls School| 85%
+Class 12| Kamala Girls School| 88%
+
+---
+
+💻 Skills & Learning Journey
+
+- 🐍 Python Programming
+- 📊 Data Analysis
+- 📈 Data Visualization
+- 📑 Microsoft Excel
+- 🤖 Artificial Intelligence
+- 💡 Business Analytics
+- ☁️ Google Colab
+
+---
+
+🚀 My Goals
+
+- Build practical knowledge in Business Analytics.
+- Improve my programming and analytical skills.
+- Work on real-world business and data projects.
+- Explore the applications of AI in business.
+- Develop a strong professional portfolio.
+
+---
+
+📬 Connect With Me
+
+- 📧 Email: ayushisaha.official@gmail.com
+- 📱 Mobile: 7003260849
+
+---
+
+🌟 Thank You for Visiting My Profile!
+
+Learning, exploring and growing — one project at a time.
+
+Ayushi Saha | BBA General | Section B
+
