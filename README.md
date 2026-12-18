@@ -26,8 +26,9 @@ I'm interested in exploring the intersection of business and marketing, technolo
 
 Qualification| Institution| Percentage
 
-Class 10| Kamala Girls School| 85%
-Class 12| Kamala Girls School| 90%
+
+|Class 10| Kamala Girls School| 85%|
+|Class 12| Kamala Girls School| 90%
 
 ---
 
