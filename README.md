@@ -25,6 +25,7 @@ I'm interested in exploring the intersection of business, technology, data and i
 🏫 Educational Background
 
 Qualification| Institution| Percentage
+
 Class 10| Kamala Girls School| 85%
 Class 12| Kamala Girls School| 88%
 
