@@ -28,6 +28,7 @@ Qualification| Institution| Percentage
 
 
  Class 10| Kamala Girls School| 85%|
+ 
 |Class 12| Kamala Girls School| 90%
 
 ---
